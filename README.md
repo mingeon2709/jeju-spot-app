@@ -6,7 +6,7 @@
 제주 여행 추천 서비스 OHRAGO의 장소·코스 테이블 구조(PostgreSQL)를 수업 조건(TiDB Cloud, 테이블 5개 이하)에 맞게 옮긴 버전입니다.
 로그인, 추천 엔진, 커뮤니티 등은 포함하지 않습니다.
 
-- 공개 URL: `배포 후 여기에 입력`
+- 공개 URL: https://jeju-spot-app-ax9hajjoijvldbzj6jrfh8.streamlit.app/
 - 기술: Streamlit(웹) · TiDB Cloud(MySQL 호환 클라우드 DB) · SQLAlchemy + PyMySQL · Streamlit Community Cloud(배포)
 
 ## 기능
